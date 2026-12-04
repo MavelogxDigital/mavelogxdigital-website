@@ -16,11 +16,11 @@
  *  alongside them so a search engine does not conclude this is a two-country
  *  business. The previous single-file site declared no areaServed at all.
  */
-import { SITE, SERVICES } from '../site';
+import { SITE, SERVICES, FAQ } from '../site';
 
 interface Props {
   /** Which page-level entity to emit alongside the sitewide graph. */
-  kind?: 'home' | 'services' | 'case-study' | 'article' | 'page';
+  kind?: 'home' | 'services' | 'case-study' | 'article' | 'faq' | 'page';
   title?: string;
   description?: string;
   /** Case study and article only. */
@@ -38,7 +38,12 @@ const ORG_ID = abs('/') + '#organization';
 const SITE_ID = abs('/') + '#website';
 
 const organization = {
-  '@type': 'Organization',
+  /* Both types, not one. ProfessionalService is a subtype of LocalBusiness and
+     is what makes the entity eligible for local results; Organization stays
+     named so every consumer that looks for it, the QA guard included, still
+     finds it. The single-file site this replaced used ProfessionalService and
+     the rebuild dropped to plain Organization, which lost that ground. */
+  '@type': ['Organization', 'ProfessionalService'],
   '@id': ORG_ID,
   name: SITE.name,
   url: abs('/'),
@@ -64,6 +69,10 @@ const organization = {
     { '@type': 'Country', name: 'Ghana' },
     'Worldwide',
   ],
+  /* sameAs is how a name becomes an entity: it ties this graph to the profiles
+     that corroborate it. Driven from SITE.social so adding one is a data edit.
+     Omitted while the list is empty, since an empty sameAs asserts nothing. */
+  ...(SITE.social.length ? { sameAs: [...SITE.social] } : {}),
 };
 
 const website = {
@@ -116,6 +125,21 @@ if (kind === 'article') {
     author: { '@id': ORG_ID },
     publisher: { '@id': ORG_ID },
     inLanguage: 'en',
+  });
+}
+
+/* The FAQ is written answer-first and was carrying no markup at all, so no
+   engine could lift it. Generated from the same FAQ array the page renders,
+   so the two cannot drift apart. */
+if (kind === 'faq') {
+  graph.push({
+    '@type': 'FAQPage',
+    '@id': here + '#faq',
+    mainEntity: FAQ.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
   });
 }
 
