@@ -7,10 +7,10 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "qa": "node scripts/check-bible-tokens.cjs && node scripts/check-cms-config.cjs && node scripts/check-site-assets.cjs && node scripts/qa.cjs && node scripts/check-image-renames.cjs",
+    "qa": "node scripts/check-bible-tokens.cjs && node scripts/check-insights.cjs && node scripts/check-site-assets.cjs && node scripts/qa.cjs && node scripts/check-image-renames.cjs",
     "check:images": "node scripts/check-image-renames.cjs",
     "check:assets": "node scripts/check-site-assets.cjs",
-    "check:cms": "node scripts/check-cms-config.cjs",
+    "check:cms": "node scripts/check-insights.cjs",
     "lighthouse": "node scripts/lighthouse.cjs"
   },
   "keywords": [],
