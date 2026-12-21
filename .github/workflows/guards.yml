@@ -1,13 +1,11 @@
 # Runs the guard suite on every pull request into main, and on main itself.
 #
-# This exists because of how the CMS publishes. An editor working in /admin/
-# does not commit to main: the editorial workflow opens a pull request, and
-# publishing is the merge.
+# This exists because Insights articles are published as pull requests:
+# adding one means adding a markdown file, and publishing is the merge.
 #
 # This workflow reports on that pull request. It is not yet a gate: a required
 # status check is a branch rule, and branch rules do not apply to a private
-# repository on a personal Free account. Read the result before merging. See
-# "Restoring enforcement" in docs/CMS.md for what makes it blocking.
+# repository on a personal Free account. Read the result before merging.
 #
 # Until 15 Nov 2026 the guards ran only when someone remembered to run them by
 # hand, on one machine, and Netlify deployed whatever was on main regardless.
