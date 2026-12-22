@@ -23,6 +23,13 @@ export const SITE = {
      every agency claims that, it says nothing, and it would undercut the Built
      for Two Markets pillar, where the specificity is the point. */
   reach: 'The work is remote, so where you are is rarely the constraint.',
+  /* Profiles that corroborate this entity, emitted as sameAs in the JSON-LD.
+     A name with nothing to tie it to is a string; a name tied to profiles is
+     an entity, and answer engines weigh the second far above the first.
+     Empty until the owner supplies the URLs, and omitted from the graph while
+     it is, since an empty sameAs asserts nothing. Add a profile here and it
+     reaches the markup with no code change. */
+  social: [] as string[],
 } as const;
 
 export const NAV = [

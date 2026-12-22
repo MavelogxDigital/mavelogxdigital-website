@@ -124,7 +124,12 @@ for (const file of pages) {
   catch (e) { fail(`${r}: JSON-LD is not valid JSON: ${e.message}`); continue; }
 
   const graph = data['@graph'] || [data];
-  const types = graph.map((g) => g['@type']);
+  /* @type may be a string or an array: the Organization entity carries both
+     Organization and ProfessionalService, so that it is one entity rather
+     than two and still answers to the name every consumer looks for. Flatten
+     before testing, or this guard reports a missing type that is present. */
+  const typeOf = (g) => (Array.isArray(g['@type']) ? g['@type'] : [g['@type']]);
+  const types = graph.flatMap(typeOf);
   const has = (t) => types.includes(t);
 
   if (!has('Organization')) fail(`${r}: JSON-LD has no Organization`);
@@ -140,7 +145,7 @@ for (const file of pages) {
 
   // The split in 11.4, in machine-readable form. The previous graph named the
   // Ghanaian WhatsApp line as the business telephone.
-  const org = graph.find((g) => g['@type'] === 'Organization');
+  const org = graph.find((g) => typeOf(g).includes('Organization'));
   if (org && org.telephone && /233/.test(String(org.telephone))) {
     fail(`${r}: JSON-LD telephone is the WhatsApp number, not the voice line (11.4)`);
   }
