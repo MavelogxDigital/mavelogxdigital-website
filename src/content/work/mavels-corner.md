@@ -132,7 +132,7 @@ decisions:
 outcome:
   - >
     The publication and the podcast are live. Writing goes up on a routine rather than as a
-    decision each time, and every piece reaches seven listening platforms as soon as it
+    decision each time, and every article reaches seven listening platforms as soon as it
     is published.
   - >
     The app is not launched. Seven of ten build phases are complete, with device testing and
