@@ -77,9 +77,9 @@ shots:
     device: full
     alt: The complete Mavel's Corner homepage on a computer, from the featured message through the latest writing, the podcast, messages sorted by season, seven start-here messages and a closing invitation to ask for prayer
     caption: On a computer. The whole homepage, top to bottom. One featured message, the latest writing, the podcast, then a way in for every season.
-  - src: /img/mavels-corner-blog-articles-desktop-1600.webp
+  - src: /img/mavels-corner-blog-archive-desktop-1600.webp
     w: 1600
-    h: 1578
+    h: 1380
     device: desktop
     alt: The blog on a computer, filters for all articles, Faith and Discipleship and Christian Living and Lifestyle with a search box, above a grid of six article cards each with a picture, category, title, excerpt, date, read time and an audio marker
     caption: On a computer. The blog archive, with category filters, search and a grid of articles, each one marked when it can be heard.
