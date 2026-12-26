@@ -83,18 +83,20 @@ shots:
     device: desktop
     alt: The blog on a computer, filters for all articles, Faith and Discipleship and Christian Living and Lifestyle with a search box, above a grid of six article cards each with a picture, category, title, excerpt, date, read time and an audio marker
     caption: On a computer. The blog archive, with category filters, search and a grid of articles, each one marked when it can be heard.
-  - src: /img/mavels-corner-article-tablet-1000.webp
-    w: 1000
-    h: 1432
+  - src: /img/mavels-corner-article-tablet-complete-600.webp
+    w: 600
+    h: 4524
     device: tablet
-    alt: A single post on a tablet, The Silence Broke At Bethlehem, with the title and picture above the opening text
-    caption: On a tablet. A post, with the title and picture first and a reading column kept narrow.
-  - src: /img/mavels-corner-podcast-phone-780.webp
-    w: 780
-    h: 1688
+    scroll: true
+    alt: A complete post on a tablet, The Silence Broke At Bethlehem, from the title and picture through the message to a row of related articles and the footer with links to listen on seven platforms
+    caption: On a tablet. A whole post, top to bottom, with the title and picture first and related reading after.
+  - src: /img/mavels-corner-podcast-phone-complete-271.webp
+    w: 271
+    h: 8000
     device: mobile
-    alt: The podcast page on a phone, the show artwork, the headline Faith you can listen to and the listen buttons
-    caption: On a phone. The podcast page, with the show artwork and a choice of platform.
+    scroll: true
+    alt: The complete podcast page on a phone, from the show artwork and listen buttons through the latest episode and a choice of platforms to a list of earlier episodes and the footer
+    caption: On a phone. The whole podcast page, top to bottom, from the latest episode to the full list.
 decisions:
   - title: Writing becomes a podcast without anyone recording it
     body: >

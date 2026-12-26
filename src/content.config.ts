@@ -34,6 +34,8 @@ const work = defineCollection({
       src: z.string(), alt: z.string(), caption: z.string().optional(),
       device: z.enum(['desktop','tablet','mobile','full']).default('desktop'),
       w: z.number().optional(), h: z.number().optional(),
+      /** A long capture shown in a scrollable frame, at the width of its device. */
+      scroll: z.boolean().default(false),
     })).optional(), // 08
     decisions: z.array(z.object({ title: z.string(), body: z.string() })).optional(),  // 09
     outcome: z.array(z.string()).optional(),      // 10

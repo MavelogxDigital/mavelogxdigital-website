@@ -110,9 +110,9 @@ const isDev = import.meta.env.DEV;
         {d.shots.map((s, i) => (
           <div class={`cs-shot cs-shot--${s.device} rv`} data-d={Math.min(i, 6)}>
             <figure>
-              {s.device === 'full' ? (
+              {(s.device === 'full' || s.scroll) ? (
                 <>
-                  <div class="cs-frame">
+                  <div class={`cs-frame cs-frame--${s.device}`}>
                     <div class="cs-frame__bar" aria-hidden="true">
                       <span class="cs-frame__dot"></span><span class="cs-frame__dot"></span>
                       <span class="cs-frame__dot"></span>
