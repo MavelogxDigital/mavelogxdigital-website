@@ -71,24 +71,12 @@ identity:
     - Serif for the masthead, titles and scripture
     - Sans for navigation, body and controls
 shots:
-  - src: /img/mavels-corner-home-desktop-1600.webp
-    w: 1600
-    h: 1067
-    device: desktop
-    alt: The Mavel's Corner homepage on desktop, a featured message titled The Silence Broke At Bethlehem beside a nativity scene with the verse Luke 2:10, under a teal masthead with Home, Blog, Podcast, Reading Plans, Prayer, About and Contact
-    caption: The homepage leads with one message, set beside its scripture. Read it, or listen instead.
-  - src: /img/mavels-corner-home-tablet-1000.webp
-    w: 1000
-    h: 1432
-    device: tablet
-    alt: The homepage on a tablet, the nativity image and verse above the featured message, with Read the message and Listen instead buttons
-    caption: On a tablet the picture moves above the words and the two actions stay together.
-  - src: /img/mavels-corner-home-phone-780.webp
-    w: 780
-    h: 1688
-    device: mobile
-    alt: The homepage on a phone, the masthead above the featured message and its two calls to action
-    caption: On a phone. One message, one way to read it, one way to hear it.
+  - src: /img/mavels-corner-home-complete-960.webp
+    w: 960
+    h: 4738
+    device: full
+    alt: The complete Mavel's Corner homepage from the featured message through the latest writing, the podcast, messages sorted by season, seven start-here messages and a closing invitation to ask for prayer
+    caption: Top to bottom. One featured message, the latest writing, the podcast, then a way in for every season.
   - src: /img/mavels-corner-blog-desktop-1600.webp
     w: 1600
     h: 1067
