@@ -9,6 +9,7 @@ import Stat from '../../components/Stat.astro';
 import Testimonial from '../../components/Testimonial.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import ReadAloud from '../../components/ReadAloud.astro';
+import { ogStem } from '../../site';
 
 export async function getStaticPaths() {
   const all = (await getCollection('work', (e) => !e.data.draft))
@@ -27,7 +28,7 @@ const isDev = import.meta.env.DEV;
   page="work"
   title={`${d.client}, Case Study | MavelogxDigital`}
   description={`${d.descriptor}. ${d.sector}, ${d.year}.`}
-  ogImage={`/img/og-${entry.id}-1200x630.png`}
+  ogImage={`/img/og-${ogStem(entry.id)}-1200x630.png`}
   schema="case-study"
   schemaImage={d.hero}
   crumbs={[{ name: 'Our Work', path: '/work/' },

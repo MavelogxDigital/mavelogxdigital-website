@@ -26,10 +26,9 @@ brief:
 challenge:
   - >
     Independent ministries fail at digital for predictable reasons, and none of them are
-    talent. Podcasting assumes a studio, a microphone, editing time and a monthly hosting
-    fee. A mobile app assumes a development team, a backend, and running costs that climb
-    with every new reader. Bible text assumes licensing written for organisations with legal
-    departments.
+    talent. Podcasting assumes production time and a monthly hosting fee. A mobile app
+    assumes a development team, a backend, and running costs that climb with every new
+    reader. Bible text assumes licensing written for organisations with legal departments.
   - >
     Each of those is a wall. Most ministries meet the first one and stop there.
   - >
