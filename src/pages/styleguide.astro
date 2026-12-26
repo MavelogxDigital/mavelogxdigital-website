@@ -13,7 +13,7 @@ import Stat from '../components/Stat.astro';
 import InsightCard from '../components/InsightCard.astro';
 import CtaBand from '../components/CtaBand.astro';
 import Field from '../components/Field.astro';
-import { SERVICES, PILLARS, PROCESS, PROJECTS } from '../site';
+import { SERVICES, PILLARS, PROCESS, PROJECTS, cardStem } from '../site';
 
 const swatches = [
   ['--coral','#FD4950','Primary action'], ['--amber','#FED136','Emphasis, large only'],
@@ -105,7 +105,7 @@ const scale = [
     </div>
     <div class="grid grid-2">
       <ProjectCard slug="mavels-corner" client="Mavel's Corner" tags={PROJECTS[3].tags} inHouse
-        imgAlt="The Mavel's Corner homepage" delay={1} />
+        imgAlt="The Mavel's Corner homepage" imgBase={cardStem('mavels-corner')} delay={1} />
       <ProjectCard slug="floks-speaks" client="Floks Speaks" tags={PROJECTS[0].tags}
         imgAlt="The Floks Speaks homepage" delay={2} />
     </div>

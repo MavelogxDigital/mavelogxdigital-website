@@ -137,6 +137,8 @@ export const PROJECTS = [
   { slug:'mavels-corner', client:"Mavel's Corner", live:'https://mavelscorner.blog',
     sector:'In-house venture, faith lifestyle', year:'2026', inHouse:true,
     featured:false, caseStudy:true,
+    /* Recaptured 26 Dec 2026. New stem so the card pictures ship under new names. */
+    cardBase:'mavels-corner-v2',
     tags:['Blog Design','Content Strategy','Brand Voice'],
     blurb:'A faith-lifestyle publication with a documented brand voice and a publishing rhythm, shown through editorial and voice work rather than visual design alone.' },
   // Torah Farms & Properties, removed from the site entirely (Bible 12.1).

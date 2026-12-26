@@ -7,8 +7,8 @@ year: "2026"
 live: https://mavelscorner.blog
 inHouse: true
 order: 4
-hero: /img/mavels-corner-1280.webp
-heroAlt: The Mavel's Corner homepage, Welcome to Mavel's Corner over a deep teal ground patterned with small crosses
+hero: /img/mavels-corner-v2-1280.webp
+heroAlt: The Mavel's Corner homepage, a featured Christmas message beside a nativity scene and the verse Luke 2:10, set on cream under a deep teal masthead
 lead: >
   Mavel's Corner is a faith-lifestyle publication. The problem here was editorial before it was
   visual. The work was a voice that could carry sustained writing without drifting, and a
@@ -71,42 +71,78 @@ identity:
     - Serif for the masthead, titles and scripture
     - Sans for navigation, body and controls
 shots:
-  - src: /img/mavels-corner-full-960.webp
-    w: 960
-    h: 2767
-    device: full
-    alt: The complete Mavel's Corner homepage, from the welcome through a scripture band, four reasons the publication exists, editor's picks, recent posts and a closing promise to the reader
-    caption: Top to bottom. A scripture band, then why the publication exists, then the writing itself.
-  - src: /img/mavels-corner-home-mobile-780.webp
-    w: 780
-    h: 1688
-    device: mobile
-    alt: The Mavel's Corner homepage on a phone, the masthead and platform row above the welcome, the positioning line and two calls to action
-    caption: On a phone. Masthead, the three words that set the boundary, then read or ask for prayer.
-  - src: /img/mavels-corner-blog-1200.webp
-    w: 1200
-    h: 750
+  - src: /img/mavels-corner-home-desktop-1600.webp
+    w: 1600
+    h: 1067
     device: desktop
-    alt: The blog index, Words for the Journey above a start-here row of seven numbered posts each carrying its scripture reference
-    caption: The blog index opens with seven posts to start on. A new reader is given a route in rather than a reverse chronological list.
-  - src: /img/mavels-corner-blog-mobile-780.webp
+    alt: The Mavel's Corner homepage on desktop, a featured message titled The Silence Broke At Bethlehem beside a nativity scene with the verse Luke 2:10, under a teal masthead with Home, Blog, Podcast, Reading Plans, Prayer, About and Contact
+    caption: The homepage leads with one message, set beside its scripture. Read it, or listen instead.
+  - src: /img/mavels-corner-home-tablet-1000.webp
+    w: 1000
+    h: 1432
+    device: tablet
+    alt: The homepage on a tablet, the nativity image and verse above the featured message, with Read the message and Listen instead buttons
+    caption: On a tablet the picture moves above the words and the two actions stay together.
+  - src: /img/mavels-corner-home-phone-780.webp
     w: 780
     h: 1688
     device: mobile
-    alt: The blog index on a phone, the heading and the numbered start-here posts stacked full width
-    caption: The numbered route in, stacked.
-  - src: /img/mavels-corner-post-1200.webp
-    w: 1200
-    h: 750
+    alt: The homepage on a phone, the masthead above the featured message and its two calls to action
+    caption: On a phone. One message, one way to read it, one way to hear it.
+  - src: /img/mavels-corner-blog-desktop-1600.webp
+    w: 1600
+    h: 1067
     device: desktop
-    alt: A single post, You Are Not in That Fire Alone, a dark masthead band above body text set on cream, with a floating listen control
-    caption: A post. Dark masthead, then cream for the reading itself, and a listen control that follows the reader down the page.
-  - src: /img/mavels-corner-post-mobile-780.webp
+    alt: The blog index on desktop, Words for the journey above the latest message with its date, read time and an audio marker
+    caption: The blog index. A heading that says who the writing is for, then the latest message with its audio marker.
+  - src: /img/mavels-corner-blog-tablet-1000.webp
+    w: 1000
+    h: 1432
+    device: tablet
+    alt: The blog index on a tablet, the heading and the latest message stacked
+    caption: The same index on a tablet, stacked.
+  - src: /img/mavels-corner-blog-phone-780.webp
     w: 780
     h: 1688
     device: mobile
-    alt: The same post on a phone, title and standfirst on the dark band with the opening paragraphs below on cream
-    caption: Cream behind the body text, which is what makes a long read bearable on a small screen.
+    alt: The blog index on a phone, the heading and the latest message at full width
+    caption: The blog index on a phone.
+  - src: /img/mavels-corner-article-desktop-1600.webp
+    w: 1600
+    h: 1067
+    device: desktop
+    alt: A single post on desktop, The Silence Broke At Bethlehem, with breadcrumbs, date, read time and a full-width image below the title
+    caption: A post. Breadcrumbs, the title, then the picture, with the reading column kept narrow.
+  - src: /img/mavels-corner-article-tablet-1000.webp
+    w: 1000
+    h: 1432
+    device: tablet
+    alt: The same post on a tablet, title and image above the opening text
+    caption: A post on a tablet.
+  - src: /img/mavels-corner-article-phone-780.webp
+    w: 780
+    h: 1688
+    device: mobile
+    alt: The same post on a phone, title and image above the opening text
+    caption: A post on a phone.
+  - src: /img/mavels-corner-podcast-desktop-1600.webp
+    w: 1600
+    h: 1067
+    device: desktop
+    alt: The podcast page on desktop, the show artwork beside the headline Faith you can listen to and buttons to listen to the latest episode or choose a platform
+    caption: The podcast page. The show artwork, one line on what it is for, and a choice of platform.
+  - src: /img/mavels-corner-podcast-tablet-1000.webp
+    w: 1000
+    h: 1432
+    device: tablet
+    alt: The podcast page on a tablet, the show artwork above the headline and its two buttons
+    caption: The podcast page on a tablet.
+  - src: /img/mavels-corner-podcast-phone-780.webp
+    w: 780
+    h: 1688
+    device: mobile
+    alt: The podcast page on a phone, the show artwork, the headline Faith you can listen to and the listen buttons
+    caption: The podcast page on a phone.
 decisions:
   - title: Writing becomes a podcast without anyone recording it
     body: >
@@ -128,14 +164,15 @@ decisions:
       only, so the features a reader uses most can never depend on a network or a quota.
   - title: A positioning line that sets the editorial boundary
     body: >
-      "Faith. Hope. Second Chances." sits directly under the masthead. Three words that tell a reader what the
-      publication is about and, more usefully for the writer, what it is not. That is what
-      keeps a personal blog from becoming a diary.
-  - title: A start-here row instead of reverse chronology
+      "Faith. Hope. Second Chances." sits inside the logo, so it is on every page without being
+      repeated in the copy. Three words that tell a reader what the publication is about and,
+      more usefully for the writer, what it is not. That is what keeps a personal blog from
+      becoming a diary.
+  - title: Reading and listening given equal weight
     body: >
-      "Read the Blog" and "Submit a Prayer Request" are given equal weight in the hero. One is
-      for a reader, the other for someone arriving in need. Treating them as peers, rather than making the
-      prayer request a footer link, is the editorial decision the design encodes.
+      The homepage leads with one message and offers two ways in, "Read the message" and "Listen
+      instead". The podcast has its own page with a choice of platform. Treating hearing as a
+      peer of reading, rather than a footer link, is the editorial decision the design encodes.
   - title: A serif masthead against a sans body
     body: >
       The display type is set in a serif while the interface stays sans. That signals publication rather than product,

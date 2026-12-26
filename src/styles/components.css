@@ -402,6 +402,7 @@
 .cs-frame__scroll img{width:100%;display:block;border:0;border-radius:0}
 .cs-frame__hint{margin-top:var(--s-2);font-size:var(--fs-small);color:var(--text-2)}
 
+.cs-shot--tablet img{max-width:520px}
 .cs-shot--mobile img{max-width:340px}
 @media (min-width:860px){.cs-shot--mobile img{max-width:none}}
 .cs-shot figure{margin:0}
