@@ -135,10 +135,14 @@ export const PROJECTS = [
     tags:['Brand Identity','Web Design','Strategy'],
     blurb:'B2B sourcing and procurement across the China\u2013Ghana\u2013Canada corridor, presented as a system rather than a brochure.' },
   { slug:'mavels-corner', client:"Mavel's Corner", live:'https://mavelscorner.blog',
-    sector:'In-house venture, faith lifestyle', year:'2026', inHouse:true,
+    sector:'In-house venture, Christian faith publishing', year:'2026', inHouse:true,
     featured:false, caseStudy:true,
+    /* Recaptured 26 Dec 2026. New stem so the card pictures ship under new names. */
+    cardBase:'mavels-corner-v2',
+    /* Share card rebuilt 26 Dec 2026 with the new wording, under a new name. */
+    ogBase:'mavels-corner-v2',
     tags:['Blog Design','Content Strategy','Brand Voice'],
-    blurb:'A faith-lifestyle publication with a documented brand voice and a publishing rhythm, shown through editorial and voice work rather than visual design alone.' },
+    blurb:'A Christian faith publication ministry with a documented brand voice and a publishing rhythm, shown through editorial and voice work rather than visual design alone.' },
   // Torah Farms & Properties, removed from the site entirely (Bible 12.1).
   // Not withheld: the card, footer link, testimonial and case study are all gone.
 ] as const;
@@ -150,6 +154,10 @@ export const CASE_STUDIES = PROJECTS.filter(p => p.caseStudy);
 /** Filename stem for a project's card images. Defaults to the slug; a project
  *  that has been recaptured carries a cardBase so the new pictures ship under
  *  new names (5.5). Pages read this rather than assembling paths themselves. */
+/** Filename stem for a project's share card, same idea as cardStem. */
+export const ogStem = (slug: string): string =>
+  (PROJECTS.find(p => p.slug === slug) as { ogBase?: string } | undefined)?.ogBase ?? slug;
+
 export const cardStem = (slug: string): string =>
   (PROJECTS.find(p => p.slug === slug) as { cardBase?: string } | undefined)?.cardBase ?? slug;
 

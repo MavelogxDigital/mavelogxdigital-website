@@ -35,6 +35,10 @@ const ACCENTS = {
   'mavels-corner':      { hex: '#2CD4AD', name: 'Teal'  },
 };
 
+/* A card whose pictures or words change ships under a new stem (5.5). Keep this
+   map in step with ogBase in src/site.ts. */
+const OG_STEM = { 'mavels-corner': 'mavels-corner-v2' };
+
 const b64 = (p) => fs.readFileSync(p).toString('base64');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -121,7 +125,11 @@ p{margin-top:18px;font-weight:400;font-size:20px;line-height:1.45;color:#B6B6BE;
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   const written = [];
 
+  /* Optional slug arguments limit the run, so one recaptured card can be
+     rebuilt without rewriting the others' bytes under their old names. */
+  const only = process.argv.slice(2);
   for (const s of studies) {
+    if (only.length && !only.includes(s.slug)) continue;
     const accent = ACCENTS[s.slug];
     if (!accent) { console.error(`no accent mapped for ${s.slug}`); process.exitCode = 1; continue; }
     const heroPath = path.join(ROOT, 'public', s.hero.replace(/^\//, ''));
@@ -130,7 +138,7 @@ p{margin-top:18px;font-weight:400;font-size:20px;line-height:1.45;color:#B6B6BE;
 
     await page.setContent(cardHtml(s, accent, hero, mark), { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);
-    const out = path.join(OUT, `og-${s.slug}-1200x630.png`);
+    const out = path.join(OUT, `og-${OG_STEM[s.slug] ?? s.slug}-1200x630.png`);
     await page.screenshot({ path: out, type: 'png' });
     written.push(`${path.basename(out)}  ${accent.name}`);
   }

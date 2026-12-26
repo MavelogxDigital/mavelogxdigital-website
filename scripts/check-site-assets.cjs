@@ -215,8 +215,10 @@ for (const f of pages) {
   const r = route(f);
   const m = r.match(/^\/work\/([^/]+)\/$/);
   if (!m) continue;
-  const want = `/img/og-${m[1]}-1200x630.png`;
-  if (!read(f).includes(`content="${HOST}${want}"`)) fail(`${r}: does not share its own card, expected ${want}`);
+  /* A recaptured card carries a version in its name (5.5), so og-<slug>-v2-... counts. */
+  const host = HOST.replace(/\./g, '\\.');
+  const want = new RegExp(`content="${host}/img/og-${m[1]}(-v\\d+)?-1200x630\\.png"`);
+  if (!want.test(read(f))) fail(`${r}: does not share its own card, expected /img/og-${m[1]}[-vN]-1200x630.png`);
 }
 
 /* --- Brand colour drift ------------------------------------------------

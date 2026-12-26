@@ -1,18 +1,18 @@
 ---
 client: Mavel's Corner
-descriptor: Publication, podcast infrastructure and brand voice for a faith-lifestyle ministry
-sector: In-house venture, faith lifestyle
+descriptor: Publication, podcast infrastructure and brand voice for a Christian faith publication ministry
+sector: In-house venture, Christian faith publishing
 services: [Web Design & Development, Podcast Production & Distribution, Brand Voice, Content Strategy]
 year: "2026"
 live: https://mavelscorner.blog
 inHouse: true
 order: 4
-hero: /img/mavels-corner-1280.webp
-heroAlt: The Mavel's Corner homepage, Welcome to Mavel's Corner over a deep teal ground patterned with small crosses
+hero: /img/mavels-corner-v2-1280.webp
+heroAlt: The Mavel's Corner homepage, a featured Christmas message beside a nativity scene and the verse Luke 2:10, set on cream under a deep teal masthead
 lead: >
-  Mavel's Corner is a faith-lifestyle publication. The problem here was editorial before it was
-  visual. The work was a voice that could carry sustained writing without drifting, and a
-  structure that made publishing a routine rather than a decision each time.
+  Mavel's Corner is a Christian faith publication ministry. The problem here was editorial
+  before it was visual. The work was a voice that could carry sustained writing without
+  drifting, and a structure that made publishing a routine rather than a decision each time.
 brief:
   - >
     Mavel's Corner is our own ministry brand, which is why it carries the hardest brief we
@@ -26,10 +26,9 @@ brief:
 challenge:
   - >
     Independent ministries fail at digital for predictable reasons, and none of them are
-    talent. Podcasting assumes a studio, a microphone, editing time and a monthly hosting
-    fee. A mobile app assumes a development team, a backend, and running costs that climb
-    with every new reader. Bible text assumes licensing written for organisations with legal
-    departments.
+    talent. Podcasting assumes production time and a monthly hosting fee. A mobile app
+    assumes a development team, a backend, and running costs that climb with every new
+    reader. Bible text assumes licensing written for organisations with legal departments.
   - >
     Each of those is a wall. Most ministries meet the first one and stop there.
   - >
@@ -43,9 +42,9 @@ strategy:
     signal drops. That one decision removed the running costs, the latency and the privacy
     problem at the same time.
   - >
-    Automate the labour, never the voice. The ministry writes. Everything downstream of the
-    writing happens without a human touching it, and no part of the automation touches the
-    message itself.
+    Protect the voice, simplify everything around it. The ministry writes. Publishing, the
+    feed and the listening platforms were set up to follow from the writing, so the message
+    stays the ministry's own and the routine stays light.
   - >
     Design to the ceiling on purpose. Where a paid service was unavoidable, its free limit was
     treated as a hard architectural constraint from day one rather than something to discover
@@ -71,49 +70,38 @@ identity:
     - Serif for the masthead, titles and scripture
     - Sans for navigation, body and controls
 shots:
-  - src: /img/mavels-corner-full-960.webp
+  - src: /img/mavels-corner-home-complete-960.webp
     w: 960
-    h: 2767
+    h: 4738
     device: full
-    alt: The complete Mavel's Corner homepage, from the welcome through a scripture band, four reasons the publication exists, editor's picks, recent posts and a closing promise to the reader
-    caption: Top to bottom. A scripture band, then why the publication exists, then the writing itself.
-  - src: /img/mavels-corner-home-mobile-780.webp
-    w: 780
-    h: 1688
-    device: mobile
-    alt: The Mavel's Corner homepage on a phone, the masthead and platform row above the welcome, the positioning line and two calls to action
-    caption: On a phone. Masthead, the three words that set the boundary, then read or ask for prayer.
-  - src: /img/mavels-corner-blog-1200.webp
-    w: 1200
-    h: 750
+    alt: The complete Mavel's Corner homepage on a computer, from the featured message through the latest writing, the podcast, messages sorted by season, seven start-here messages and a closing invitation to ask for prayer
+    caption: On a computer. The whole homepage, top to bottom. One featured message, the latest writing, the podcast, then a way in for every season.
+  - src: /img/mavels-corner-blog-archive-desktop-1600.webp
+    w: 1600
+    h: 1380
     device: desktop
-    alt: The blog index, Words for the Journey above a start-here row of seven numbered posts each carrying its scripture reference
-    caption: The blog index opens with seven posts to start on. A new reader is given a route in rather than a reverse chronological list.
-  - src: /img/mavels-corner-blog-mobile-780.webp
-    w: 780
-    h: 1688
+    alt: The blog on a computer, filters for all articles, Faith and Discipleship and Christian Living and Lifestyle with a search box, above a grid of six article cards each with a picture, category, title, excerpt, date, read time and an audio marker
+    caption: On a computer. The blog archive, with category filters, search and a grid of articles, each one marked when it can be heard.
+  - src: /img/mavels-corner-article-tablet-complete-600.webp
+    w: 600
+    h: 4524
+    device: tablet
+    scroll: true
+    alt: A complete post on a tablet, The Silence Broke At Bethlehem, from the title and picture through the message to a row of related articles and the footer with links to listen on seven platforms
+    caption: On a tablet. A whole post, top to bottom, with the title and picture first and related reading after.
+  - src: /img/mavels-corner-podcast-phone-complete-271.webp
+    w: 271
+    h: 8000
     device: mobile
-    alt: The blog index on a phone, the heading and the numbered start-here posts stacked full width
-    caption: The numbered route in, stacked.
-  - src: /img/mavels-corner-post-1200.webp
-    w: 1200
-    h: 750
-    device: desktop
-    alt: A single post, You Are Not in That Fire Alone, a dark masthead band above body text set on cream, with a floating listen control
-    caption: A post. Dark masthead, then cream for the reading itself, and a listen control that follows the reader down the page.
-  - src: /img/mavels-corner-post-mobile-780.webp
-    w: 780
-    h: 1688
-    device: mobile
-    alt: The same post on a phone, title and standfirst on the dark band with the opening paragraphs below on cream
-    caption: Cream behind the body text, which is what makes a long read bearable on a small screen.
+    scroll: true
+    alt: The complete podcast page on a phone, from the show artwork and listen buttons through the latest episode and a choice of platforms to a list of earlier episodes and the footer
+    caption: On a phone. The whole podcast page, top to bottom, from the latest episode to the full list.
 decisions:
-  - title: Writing becomes a podcast without anyone recording it
+  - title: Writing becomes a podcast without a second workflow
     body: >
-      A devotional published on the site becomes a narrated episode and appears across seven
-      listening platforms. No microphone was bought, no studio was booked, and no episode has
-      been edited by hand. For a solo publisher that is the difference between a podcast
-      being a weekly production commitment and a podcast being a byproduct of writing.
+      An article published on the site becomes an episode and appears across seven listening
+      platforms. For a solo publisher that is the difference between a podcast being a weekly
+      production commitment and a podcast being a byproduct of writing.
   - title: The prayer journal never leaves the phone
     body: >
       A prayer journal holds the most sensitive thing a faith app can hold. People write
@@ -128,14 +116,15 @@ decisions:
       only, so the features a reader uses most can never depend on a network or a quota.
   - title: A positioning line that sets the editorial boundary
     body: >
-      "Faith. Hope. Second Chances." sits directly under the masthead. Three words that tell a reader what the
-      publication is about and, more usefully for the writer, what it is not. That is what
-      keeps a personal blog from becoming a diary.
-  - title: A start-here row instead of reverse chronology
+      "Faith. Hope. Second Chances." sits inside the logo, so it is on every page without being
+      repeated in the copy. Three words that tell a reader what the publication is about and,
+      more usefully for the writer, what it is not. That is what keeps a personal blog from
+      becoming a diary.
+  - title: Reading and listening given equal weight
     body: >
-      "Read the Blog" and "Submit a Prayer Request" are given equal weight in the hero. One is
-      for a reader, the other for someone arriving in need. Treating them as peers, rather than making the
-      prayer request a footer link, is the editorial decision the design encodes.
+      The homepage leads with one message and offers two ways in, "Read the message" and "Listen
+      instead". The podcast has its own page with a choice of platform. Treating hearing as a
+      peer of reading, rather than a footer link, is the editorial decision the design encodes.
   - title: A serif masthead against a sans body
     body: >
       The display type is set in a serif while the interface stays sans. That signals publication rather than product,
@@ -143,8 +132,8 @@ decisions:
 outcome:
   - >
     The publication and the podcast are live. Writing goes up on a routine rather than as a
-    decision each time, and every piece reaches seven listening platforms without anyone
-    recording or editing anything.
+    decision each time, and every article reaches seven listening platforms as soon as it
+    is published.
   - >
     The app is not launched. Seven of ten build phases are complete, with device testing and
     store submission still ahead, and one feature waiting on a third party outside our
