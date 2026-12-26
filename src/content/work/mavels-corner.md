@@ -43,9 +43,9 @@ strategy:
     signal drops. That one decision removed the running costs, the latency and the privacy
     problem at the same time.
   - >
-    Automate the labour, never the voice. The ministry writes. Everything downstream of the
-    writing happens without a human touching it, and no part of the automation touches the
-    message itself.
+    Protect the voice, simplify everything around it. The ministry writes. Publishing, the
+    feed and the listening platforms were set up to follow from the writing, so the message
+    stays the ministry's own and the routine stays light.
   - >
     Design to the ceiling on purpose. Where a paid service was unavoidable, its free limit was
     treated as a hard architectural constraint from day one rather than something to discover
@@ -98,12 +98,11 @@ shots:
     alt: The complete podcast page on a phone, from the show artwork and listen buttons through the latest episode and a choice of platforms to a list of earlier episodes and the footer
     caption: On a phone. The whole podcast page, top to bottom, from the latest episode to the full list.
 decisions:
-  - title: Writing becomes a podcast without anyone recording it
+  - title: Writing becomes a podcast without a second workflow
     body: >
-      A devotional published on the site becomes a narrated episode and appears across seven
-      listening platforms. No microphone was bought, no studio was booked, and no episode has
-      been edited by hand. For a solo publisher that is the difference between a podcast
-      being a weekly production commitment and a podcast being a byproduct of writing.
+      A devotional published on the site becomes an episode and appears across seven listening
+      platforms. For a solo publisher that is the difference between a podcast being a weekly
+      production commitment and a podcast being a byproduct of writing.
   - title: The prayer journal never leaves the phone
     body: >
       A prayer journal holds the most sensitive thing a faith app can hold. People write
@@ -134,8 +133,8 @@ decisions:
 outcome:
   - >
     The publication and the podcast are live. Writing goes up on a routine rather than as a
-    decision each time, and every piece reaches seven listening platforms without anyone
-    recording or editing anything.
+    decision each time, and every piece reaches seven listening platforms as soon as it
+    is published.
   - >
     The app is not launched. Seven of ten build phases are complete, with device testing and
     store submission still ahead, and one feature waiting on a third party outside our
