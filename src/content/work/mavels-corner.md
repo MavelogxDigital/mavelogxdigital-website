@@ -1,7 +1,7 @@
 ---
 client: Mavel's Corner
-descriptor: Publication, podcast infrastructure and brand voice for a faith-lifestyle ministry
-sector: In-house venture, faith lifestyle
+descriptor: Publication, podcast infrastructure and brand voice for a Christian faith publication ministry
+sector: In-house venture, Christian faith publishing
 services: [Web Design & Development, Podcast Production & Distribution, Brand Voice, Content Strategy]
 year: "2026"
 live: https://mavelscorner.blog
@@ -10,9 +10,9 @@ order: 4
 hero: /img/mavels-corner-v2-1280.webp
 heroAlt: The Mavel's Corner homepage, a featured Christmas message beside a nativity scene and the verse Luke 2:10, set on cream under a deep teal masthead
 lead: >
-  Mavel's Corner is a faith-lifestyle publication. The problem here was editorial before it was
-  visual. The work was a voice that could carry sustained writing without drifting, and a
-  structure that made publishing a routine rather than a decision each time.
+  Mavel's Corner is a Christian faith publication ministry. The problem here was editorial
+  before it was visual. The work was a voice that could carry sustained writing without
+  drifting, and a structure that made publishing a routine rather than a decision each time.
 brief:
   - >
     Mavel's Corner is our own ministry brand, which is why it carries the hardest brief we
