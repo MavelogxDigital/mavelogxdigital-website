@@ -75,62 +75,20 @@ shots:
     w: 960
     h: 4738
     device: full
-    alt: The complete Mavel's Corner homepage from the featured message through the latest writing, the podcast, messages sorted by season, seven start-here messages and a closing invitation to ask for prayer
-    caption: Top to bottom. One featured message, the latest writing, the podcast, then a way in for every season.
-  - src: /img/mavels-corner-blog-desktop-1600.webp
-    w: 1600
-    h: 1067
-    device: desktop
-    alt: The blog index on desktop, Words for the journey above the latest message with its date, read time and an audio marker
-    caption: The blog index. A heading that says who the writing is for, then the latest message with its audio marker.
-  - src: /img/mavels-corner-blog-tablet-1000.webp
-    w: 1000
-    h: 1432
-    device: tablet
-    alt: The blog index on a tablet, the heading and the latest message stacked
-    caption: The same index on a tablet, stacked.
-  - src: /img/mavels-corner-blog-phone-780.webp
-    w: 780
-    h: 1688
-    device: mobile
-    alt: The blog index on a phone, the heading and the latest message at full width
-    caption: The blog index on a phone.
-  - src: /img/mavels-corner-article-desktop-1600.webp
-    w: 1600
-    h: 1067
-    device: desktop
-    alt: A single post on desktop, The Silence Broke At Bethlehem, with breadcrumbs, date, read time and a full-width image below the title
-    caption: A post. Breadcrumbs, the title, then the picture, with the reading column kept narrow.
+    alt: The complete Mavel's Corner homepage on a computer, from the featured message through the latest writing, the podcast, messages sorted by season, seven start-here messages and a closing invitation to ask for prayer
+    caption: On a computer. The whole homepage, top to bottom. One featured message, the latest writing, the podcast, then a way in for every season.
   - src: /img/mavels-corner-article-tablet-1000.webp
     w: 1000
     h: 1432
     device: tablet
-    alt: The same post on a tablet, title and image above the opening text
-    caption: A post on a tablet.
-  - src: /img/mavels-corner-article-phone-780.webp
-    w: 780
-    h: 1688
-    device: mobile
-    alt: The same post on a phone, title and image above the opening text
-    caption: A post on a phone.
-  - src: /img/mavels-corner-podcast-desktop-1600.webp
-    w: 1600
-    h: 1067
-    device: desktop
-    alt: The podcast page on desktop, the show artwork beside the headline Faith you can listen to and buttons to listen to the latest episode or choose a platform
-    caption: The podcast page. The show artwork, one line on what it is for, and a choice of platform.
-  - src: /img/mavels-corner-podcast-tablet-1000.webp
-    w: 1000
-    h: 1432
-    device: tablet
-    alt: The podcast page on a tablet, the show artwork above the headline and its two buttons
-    caption: The podcast page on a tablet.
+    alt: A single post on a tablet, The Silence Broke At Bethlehem, with the title and picture above the opening text
+    caption: On a tablet. A post, with the title and picture first and a reading column kept narrow.
   - src: /img/mavels-corner-podcast-phone-780.webp
     w: 780
     h: 1688
     device: mobile
     alt: The podcast page on a phone, the show artwork, the headline Faith you can listen to and the listen buttons
-    caption: The podcast page on a phone.
+    caption: On a phone. The podcast page, with the show artwork and a choice of platform.
 decisions:
   - title: Writing becomes a podcast without anyone recording it
     body: >
