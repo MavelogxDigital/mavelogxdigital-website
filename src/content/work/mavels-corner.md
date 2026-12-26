@@ -99,7 +99,7 @@ shots:
 decisions:
   - title: Writing becomes a podcast without a second workflow
     body: >
-      A devotional published on the site becomes an episode and appears across seven listening
+      An article published on the site becomes an episode and appears across seven listening
       platforms. For a solo publisher that is the difference between a podcast being a weekly
       production commitment and a podcast being a byproduct of writing.
   - title: The prayer journal never leaves the phone
