@@ -697,3 +697,9 @@
   .wafab__mark{width:32px; height:32px}
   .wafab__label{padding-right:6px}
 }
+
+/* About: competencies. Tool names only, no descriptive copy. */
+.stack{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-lg,14px);padding:var(--s-4)}
+.stack__title{font-size:var(--fs-h4);font-weight:600;margin-bottom:var(--s-2)}
+.stack__list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.stack__list li{border:1px solid var(--border);border-radius:999px;padding:.3rem .75rem;font-size:var(--fs-small);color:var(--text-2)}
