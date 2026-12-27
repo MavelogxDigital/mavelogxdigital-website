@@ -9,6 +9,20 @@ import Pillar from '../components/Pillar.astro';
 import Stat from '../components/Stat.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { PILLARS, SITE } from '../site';
+
+/* Competencies. Tool names only, on purpose: a named exception to Build Bible
+ * 10.1, About page only. Case studies stay plumbing free. List only what has
+ * been confirmed as used. Groups can be reordered or moved as whole blocks. */
+const STACK = [
+  { group: 'Front end', tools: ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'Astro', 'Next.js', 'React', 'Tailwind CSS', 'Eleventy', 'Nunjucks', 'Markdown'] },
+  { group: 'Mobile, in progress', tools: ['React Native', 'Expo', 'Expo Router'] },
+  { group: 'Content and publishing', tools: ['Decap CMS', 'Sanity', 'Podcast RSS'] },
+  { group: 'Accounts and data', tools: ['Firebase Authentication', 'Netlify Identity'] },
+  { group: 'Back end and payments', tools: ['Node.js', 'Serverless functions', 'Cloudflare R2', 'Stripe', 'Formspree'] },
+  { group: 'Hosting, domains and email', tools: ['GitHub', 'Netlify', 'Cloudflare DNS', 'ImprovMX', 'Brevo'] },
+  { group: 'Search and measurement', tools: ['Structured data', 'Sitemaps', 'Search Console', 'GA4'] },
+  { group: 'Quality control', tools: ['Playwright', 'Lighthouse', 'ESLint'] },
+];
 ---
 <BaseLayout
   page="about"
@@ -153,6 +167,19 @@ import { PILLARS, SITE } from '../site';
       <p style="color:var(--text-2);font-size:var(--fs-small);margin-top:var(--s-4)">
         Based in {SITE.base}. {SITE.delivers} are the markets we know best. {SITE.reach}
       </p>
+    </div>
+  </section>
+
+  <section class="section container" id="stack">
+    <SectionHead eyebrow="What we build with" heading="Our stack."
+      lead="Every site we ship is planned, built and tested from start to finish. This is the range we work in, which is why we can take on complex jobs." />
+    <div class="grid grid-2">
+      {STACK.map((g, i) => (
+        <div class="stack rv" data-d={String(i % 3)}>
+          <h3 class="stack__title">{g.group}</h3>
+          <ul class="stack__list">{g.tools.map((t) => <li>{t}</li>)}</ul>
+        </div>
+      ))}
     </div>
   </section>
 
